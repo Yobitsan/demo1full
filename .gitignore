@@ -1,0 +1,5 @@
+demo1env/
+__pycache__/
+outputs/
+uploads/
+*.pyc
